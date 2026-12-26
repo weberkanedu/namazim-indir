@@ -4,7 +4,7 @@
 
 Beş vakit namazı vaktinde kılmana yardım eden Android uygulaması. Ücretsiz. Reklam yok, hesap açmak yok.
 
-### İndirme çok yakında burada
+### [⬇ Namazım'ı indir](https://github.com/weberkanedu/namazim-indir/releases/latest/download/Namazim.apk)
 
 Android 12 ve üstü · yaklaşık 11 MB
 
@@ -17,7 +17,7 @@ Görüntülerdeki kayıtlar örnektir.
 
 ## Nasıl kurulur
 
-1. İndirme bağlantısına telefonundan dokun, inen dosyayı aç.
+1. Yukarıdaki bağlantıya telefonundan dokun, inen dosyayı aç.
 2. Android, tarayıcından uygulama yüklemek için izin ister. İzin ver, geri dön.
 3. Play Protect uygulamayı tanımadığını söyleyebilir. Dosyayı bu sayfadan indirdiysen devam edebilirsin.
 4. Uygulama açılınca seni adım adım götürür: konum, bildirim, mezhep.
